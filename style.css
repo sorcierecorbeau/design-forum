@@ -1,0 +1,360 @@
+/* ============================================================
+   1. IMAGE DE FOND ET CONFIGURATION GÉNÉRALE
+   ============================================================ */
+body {
+    background-image: url('https://www.aht.li/3960843/FOND_STPATRICKS20261.jpg') !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-position: top center !important;
+    background-attachment: fixed !important;
+    color: #e2c325 !important;
+}
+
+#wrap {
+    max-width: 1350px !important;
+    margin: 20px auto !important;
+    border-radius: 35px 10px 35px 10px !important;
+    border: 15px solid #e2c325 !important;
+    background-color: transparent !important;
+    padding: 30px !important;
+}
+
+/* ============================================================
+   2. SUPPRESSIONS (Recherche, Titres, Icônes)
+   ============================================================ */
+#search-box, .search-header, #search-menu, .navbar a[href*="search"], #site-description h1, #site-description p { 
+    display: none !important; 
+}
+
+.forabg li.header dt, .forumbg li.header dt {
+    font-size: 0 !important;
+    visibility: hidden !important;
+    height: 0 !important;
+}
+
+dl.icon dt { background-image: none !important; padding-left: 0 !important; }
+
+/* ============================================================
+   3. BARRE DE MENU (#112a13 + Saut + Lueur)
+   ============================================================ */
+.navbar ul.navlinks, .navbar ul.linklist {
+    display: flex !important;
+    justify-content: center !important;
+    background-color: #112a13 !important;
+    border: 3px solid #e2c325 !important;
+    border-radius: 35px 10px 35px 10px !important;
+    width: fit-content !important;
+    margin: 0 auto 50px auto !important;
+    padding: 12px 30px !important;
+}
+
+.navbar a {
+    color: #e2c325 !important;
+    font-weight: bold !important;
+    text-transform: uppercase;
+    margin: 0 20px !important;
+    transition: 0.3s ease-in-out;
+    display: inline-block;
+    text-decoration: none !important;
+}
+
+.navbar a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 10px #46780d !important;
+    transform: translateY(-4px) !important;
+}
+
+/* ============================================================
+   4. CATÉGORIES ET BOUTONS
+   ============================================================ */
+.forabg, .forumbg {
+    background-color: #112a13 !important;
+    border: 8px solid #e2c325 !important;
+    border-radius: 35px 10px 35px 10px !important;
+    margin-bottom: 60px !important;
+    padding: 20px !important;
+}
+
+li.row dl.icon dt {
+    width: 100% !important;
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+a.forumtitle {
+    color: #e2c325 !important;
+    font-weight: bold !important;
+    padding: 10px 25px !important;
+    background-color: rgba(70, 120, 13, 0.4) !important;
+    border: 2px solid #e2c325 !important;
+    border-radius: 35px 10px 35px 10px !important;
+    transition: all 0.5s ease-in-out !important;
+    display: inline-block;
+    margin-bottom: 10px !important;
+}
+
+a.forumtitle:hover {
+    color: #ffffff !important;
+    background-color: #46780d !important;
+    transform: scale(1.05) !important;
+}
+
+.forum-description { color: #e2c325 !important; text-align: center !important; }
+
+li.row {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    border-bottom: 1px dashed #e2c325 !important;
+    padding: 25px 0 !important;
+}
+
+/* ============================================================
+   5. CORRECTION DES COULEURS (TON IMAGE)
+   ============================================================ */
+
+/* A. PROFIL : Change les textes gris/bleus en JAUNE */
+.postprofile, .postprofile a, .postprofile strong, .postprofile dt, .postprofile dd {
+    color: #e2c325 !important;
+    text-decoration: none !important;
+}
+
+/* B. ÉDITEUR : Change le fond beige de la zone de texte en VERT FONCÉ */
+#message-box textarea, #message {
+    background-color: #112a13 !important; /* Fond foncé */
+    color: #e2c325 !important;            /* Écriture jaune */
+    border: 2px solid #e2c325 !important;
+    border-radius: 20px !important;
+    padding: 15px !important;
+}
+
+/* C. MENUS DU BAS : Change les barres noires (Sauter vers / Modération) */
+select, .inputbox, .jumpbox {
+    background-color: #112a13 !important; /* Fond vert foncé */
+    color: #e2c325 !important;            /* Texte jaune */
+    border: 1px solid #e2c325 !important;
+    border-radius: 5px !important;
+    padding: 3px !important;
+}
+
+/* ============================================================
+   6. MESSAGES ET BLOCS
+   ============================================================ */
+.post {
+    background-color: rgba(17, 42, 19, 0.6) !important;
+    border: 2px solid #e2c325 !important;
+    border-radius: 35px 10px 35px 10px !important;
+    margin-bottom: 30px !important;
+    padding: 15px !important;
+}
+
+.postprofile img { border: none !important; box-shadow: none !important; background: transparent !important; }
+
+.postprofile .avatar img {
+    border: 2px solid #e2c325 !important;
+    border-radius: 15px !important;
+}
+
+.stat-block, #viewonline {
+    background-color: #112a13 !important;
+    border: 6px solid #e2c325 !important;
+    border-radius: 35px 10px 35px 10px !important;
+    padding: 25px !important;
+    margin-top: 50px !important;
+}
+
+
+
+
+
+
+
+
+/* ============================================================
+   7. Footer 
+   ============================================================ */
+/* Réduit la taille globale du texte du footer */
+#page-footer, .footer, .copyright {
+    font-size: 9px !important;
+    text-transform: none !important; /* Enlève les MAJUSCULES si besoin */
+}
+
+/* Ajuste la couleur pour que ce soit moins "flashy" */
+#page-footer a {
+    color: #FFD700 !important; /* Garde le jaune or mais plus petit */
+    text-decoration: none;
+}
+
+
+
+
+
+/* ============================================================
+   8. Sujets 
+   ============================================================ */
+
+
+
+/* Centrer les titres (Forums et Sujets) */
+ a.topictitle {
+    display: block !important;
+    text-align: none !important;
+    width: 100% !important;
+}
+
+/* Centrer les textes de description sous les titres */
+  
+dd.posts, dd.views, dd.lastpost,
+.topiclist dfn, .postbody .content {
+    text-align: center !important;
+}
+
+/* Aligne le titre et les boutons de controle sur la meme ligne */
+.postbody {
+    display: flex;
+    flex-direction: column;
+}
+
+.postbody h2 {
+    display: inline-block !important;
+    width: auto !important; /* La ligne s'adaptera au titre */
+    border-bottom: 2px solid #FFD700 !important;
+    margin-right: 20px;
+}
+
+.post-buttons {
+    margin-top: -35px; /* Remonte les boutons au niveau du titre */
+    float: right;
+}
+
+
+
+
+/* ============================================================
+   9. Avatar Profil Enligne/Offline - ST-PATRICK FINAL + HOVER
+   ============================================================ */
+
+/* 1. STYLE COMMUN (Barre large, texte centré et double ligne jaune) */
+.postprofile .online, 
+.postprofile .offline, 
+.postprofile dl dt strong {
+    color: #FFD700 !important;
+    text-transform: uppercase !important;
+    font-weight: bold !important;
+    padding: 10px 0 !important;
+    display: block !important;
+    text-align: center !important;
+    width: 100% !important; 
+    box-sizing: border-box !important;
+    border-bottom: 2px solid #FFD700 !important;
+    box-shadow: 0 4px 0 #FFD700 !important; 
+    margin-bottom: 15px !important;
+    text-shadow: 2px 2px 3px #000 !important;
+    transition: all 0.3s ease !important; /* Transition douce pour l'effet */
+    cursor: pointer;
+}
+
+/* 2. ÉTAT PAR DÉFAUT : NOIR (Hors ligne) */
+.postprofile dl dt strong, 
+.postprofile .offline {
+    background: linear-gradient(to bottom, #444444, #000000) !important;
+}
+
+/* 3. ÉTAT EN LIGNE : VERT (Connecté) */
+.postprofile.online dt strong, 
+.online .postprofile dl dt strong,
+.postprofile .online {
+    background: linear-gradient(to bottom, #228B22, #006400) !important;
+}
+
+/* --- EFFET AU SURVOL DE LA SOURIS (HOVER) --- */
+.postprofile dl dt strong:hover, 
+.postprofile .online:hover, 
+.postprofile .offline:hover {
+    filter: brightness(1.2) !important; /* Éclaircit la barre */
+    box-shadow: 0 4px 0 #FFD700, 0 0 15px rgba(255, 215, 0, 0.5) !important; /* Ajoute une lueur */
+}
+
+/* 4. Animation du point "En Ligne" */
+.postprofile .online img, 
+.online-img {
+    filter: drop-shadow(0 0 5px #FFD700) !important;
+    border: 1px solid #FFD700 !important;
+    border-radius: 50% !important;
+    animation: flash-online 2s infinite ease-in-out !important;
+}
+
+@keyframes flash-online {
+    0% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.3); box-shadow: 0 0 10px #FFD700; }
+    100% { opacity: 0.5; transform: scale(1); }
+}
+
+/* 5. Centrage complet du profil */
+.postprofile {
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+.postprofile dd { text-align: center !important; color: #FFD700 !important; margin: 5px 0 !important; }
+.postprofile dt, .postprofile dt a img { margin-left: auto !important; margin-right: auto !important; display: block !important; }
+
+
+
+
+
+
+
+/* ============================================================
+/* 10. Page à numéros - Style Trèfle St-Patrick */
+/* ============================================================ */
+
+.pagination span a, .pagination span b {
+    color: #FFD700 !important; /* Jaune d'or */
+    background-color: #008000 !important; /* Vert forêt */
+    border: 2px solid #FFD700 !important;
+    padding: 4px 8px !important;
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60% !important; /* Forme un peu plus organique/arrondie */
+    text-decoration: none !important;
+    font-weight: bold !important;
+    display: inline-block;
+    margin: 0 2px;
+}
+
+/* Ajout du petit trèfle avant le numéro */
+.pagination span a::before, .pagination span b::before {
+    content: "♣ " !important;
+    color: #FFD700 !important;
+    font-size: 14px;
+}
+
+/* Effet au survol */
+.pagination span a:hover {
+    background-color: #FFD700 !important;
+    color: #008000 !important;
+    transform: scale(1.1); /* Le trèfle grossit un peu au survol */
+    transition: 0.2s;
+}
+
+/* Page actuelle */
+.pagination span b {
+    background-color: #004d00 !important;
+    border-color: #ffffff !important;
+}
+
+
+
+
+
+
+/* ============================================================
+  11. Boutons En haut Accueil Membres Groupes ...
+   ============================================================ */
+
+/* Masquer FAQ et Groupes */
+a[href="/faq"], a[href="/groups"] { 
+    display: none !important; 
+}
+
